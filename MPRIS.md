@@ -7,7 +7,7 @@ MPRIS Media Player Remote Interfacing Specification
 Current version and official website
 ------------------------------------
 
-This page documents MPRIS version 1.0, which is now outdated. The most current specification of versions 2.1 or newer can be found on [[http://mpris.org/|Http://mpris.org/]]
+This page documents MPRIS version 1.0, which is now outdated. The most current specification of versions 2.1 or newer can be found on https://www.freedesktop.org/wiki/Specifications/mpris-spec/
 
 Definitions
 -----------
